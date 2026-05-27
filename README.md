@@ -1,4 +1,4 @@
-# Visual Brief Builder
+﻿# Visual Brief Builder
 
 A local-first visual brief and render handoff tool for architectural / interior visualization workflows.
 
@@ -31,8 +31,7 @@ Core workflow:
 
 ## Development
 
-`ash
+```bash
 npm install
 npm run dev
 npm run build
-@"
